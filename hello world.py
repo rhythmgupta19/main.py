@@ -1,0 +1,8 @@
+print("hello world")
+print("hello world")
+print ("hello world")
+print ("rhythm")
+print("i am starting coding till monday")
+print ('i have to work hard for my future')
+print ("4+6=199")
+print("tripathi")
