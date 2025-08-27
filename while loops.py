@@ -1,18 +1,28 @@
+<<<<<<< HEAD
 # As the name suggest,while loop execute statements while the condition is true.
 # As soon as the condition become false,the interpreter comes out of the while loop
 #  while loop is nothing but a conditional loop.
+=======
+# As th ename suggest,while loop execute statements while the condition is true.
+# As soon as the condition become false,the interpriter comes out of the while loop
+#  while loop is nothng but a conditional loop.
+>>>>>>> c7bd4d9 (Added .gitignore to ignore VS Code settings)
 
 # 1.
 count = 1
 while count <= 5:
     print("hello world")
     count += 1
+<<<<<<< HEAD
     
+=======
+>>>>>>> c7bd4d9 (Added .gitignore to ignore VS Code settings)
 # 2
 count = 18
 while count <= 20:
     print("rhythm is not yet 20")
     count += 1
+<<<<<<< HEAD
 
 # 3.
 time_left = 5
@@ -21,6 +31,14 @@ while time_left > 0:
 time_left -= 1
 print("time is up")
 
+=======
+# 3.
+# time_left = 5
+# while time_left > 0:
+#     print(time_left,"second left")
+# time_left -= 1
+# print("time is up")
+>>>>>>> c7bd4d9 (Added .gitignore to ignore VS Code settings)
 
 # 4.
 # i = int(input("enter the value"))
@@ -31,10 +49,17 @@ print("time is up")
 print("game over")
 
 # 5.infinite loop
+<<<<<<< HEAD
 # count = 99
 # while count > 0:
 #     print(count)
 #     count = count+1      
+=======
+count = 99
+while count > 0:
+    print(count)
+    count = count+1      
+>>>>>>> c7bd4d9 (Added .gitignore to ignore VS Code settings)
 
 #  5.
 count = 99
